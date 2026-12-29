@@ -2,7 +2,7 @@
 
 A free web tool that designs centrifugal pump systems. Enter your data, and it sizes the pump, picks the best arrangement and draws the hydraulic profile of the line.
 
-**[Open the tool](https://mahmoudsalah113322-create.github.io/centrifugal-pump-design/)**
+**[Open the tool](https://mahmoudsalah113322-create.github.io/pump-design-tool/)**
 
 ![Screenshot of the tool](screenshot.png)
 
